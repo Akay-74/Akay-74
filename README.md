@@ -44,7 +44,7 @@
     </td>
     <td width="50%">
       <h3>🧮 <a href="https://github.com/tensorflow/tensorflow/pulls?q=is%3Apr+author%3AAkay-74">TensorFlow</a></h3>
-      <p><strong>15+ bug-fix pull requests</strong> under review across linear algebra operators, <code>tf.signal</code>, the NumPy API and <code>vectorized_map</code></p>
+      <p><strong>Bug-fix pull requests</strong> for linear algebra operators, <code>tf.signal</code>, the NumPy API and <code>vectorized_map</code></p>
     </td>
   </tr>
   <tr>
